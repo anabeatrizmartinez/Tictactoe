@@ -1,0 +1,46 @@
+@import "./base.css";
+@import "tailwindcss";
+@import "@fontsource/poppins";
+
+:root {
+  --primary-color: rgba(192, 89, 217, 1);
+  --secondary-color: #db92ec;
+  --text-color: #ffffff;
+  --background-color: #242424;
+  --link-hover-color: rgba(192, 89, 217, 0.2);
+}
+
+body {
+  background-color: var(--background-color);
+}
+
+#app {
+  font-family: "Poppins", sans-serif;
+  color: #fff;
+  background-color: var(--background-color);
+}
+
+a {
+  text-decoration: none;
+  color: var(--primary-color);
+  transition: 0.4s;
+  padding: 3px;
+  cursor: pointer;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+/******************** For lists ********************/
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+/******************** media ********************/
+@media (hover: hover) {
+  a:hover {
+    background-color: var(--link-hover-color);
+    text-decoration-line: underline;
+  }
+}
