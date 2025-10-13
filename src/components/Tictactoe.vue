@@ -1,7 +1,7 @@
 <template>
   <h1 class="mb-8 text-3xl font-bold">Tic Tac Toe</h1>
 
-  <h3 class="text-xl mb-4">Player {{ player }}'s turn</h3>
+  <h3 v-if="!winner" class="text-xl mb-4">Player {{ player }}'s turn</h3>
 
   <!-- Grid -->
   <div class="flex flex-col items-center mb-8">
