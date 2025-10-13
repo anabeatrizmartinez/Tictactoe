@@ -1,10 +1,11 @@
-@import "./base.css";
 @import "tailwindcss";
+/* @import "./base.css"; */
 @import "@fontsource/poppins";
 
 :root {
   --primary-color: rgba(192, 89, 217, 1);
   --secondary-color: #db92ec;
+  --tertiary-color: rgba(89, 217, 255, 1);
   --text-color: #ffffff;
   --background-color: #242424;
   --link-hover-color: rgba(192, 89, 217, 0.2);
@@ -29,6 +30,12 @@ a {
   overflow: hidden;
   white-space: nowrap;
   text-overflow: ellipsis;
+}
+
+.cell {
+  font-size: 2.25rem;
+  line-height: 2.5rem;
+  display: flex;
 }
 
 /******************** For lists ********************/

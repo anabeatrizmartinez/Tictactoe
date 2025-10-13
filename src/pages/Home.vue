@@ -1,19 +1,14 @@
 <template>
-  <v-app id="app">
-    <Tictactoe />
-  </v-app>
+  <main class="pt-8 text-center">
+    <v-app id="app">
+      <Tictactoe />
+    </v-app>
+  </main>
 </template>
 
 
-<script>
+<script setup>
 import Tictactoe from '@/components/Tictactoe.vue';
-
-export default {
-  name: "App",
-  components: {
-    Tictactoe
-  }
-};
 </script>
 
 

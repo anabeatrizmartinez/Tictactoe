@@ -1,12 +1,12 @@
 # Ana Beatriz Martinez
 
-## Tictactoe Game
+## Tic Tac Toe Game
  
  Welcome! This project is built with Vue.js and Vite.
  
  ## Description
  
- Simple Tictactoe game.
+ Simple Tic Tac Toe game.
  
  ## Technologies Used
  
@@ -15,7 +15,7 @@
  - HTML5
  - CSS3
  - Vite
- - Tailwind
+ - Tailwind CSS
 
 ## Contact
 
